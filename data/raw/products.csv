@@ -1,0 +1,11 @@
+product_id,product_name,category,price,stock_quantity
+1,Laptop,Electronics,55000,49
+2,Mouse,Accessories,800,61
+3,Keyboard,Accessories,1500,95
+4,Monitor,Electronics,12000,93
+5,Headphones,Accessories,2500,57
+6,Mobile,Electronics,25000,66
+7,Tablet,Electronics,18000,76
+8,Webcam,Accessories,3000,67
+9,Printer,Electronics,9000,25
+10,Speaker,Accessories,4000,41
